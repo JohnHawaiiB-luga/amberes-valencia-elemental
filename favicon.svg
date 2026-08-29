@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Begoña Arlin">
+  <rect width="64" height="64" rx="12" fill="#eee4d3"/>
+  <rect x="5.5" y="5.5" width="53" height="53" rx="9" fill="none" stroke="#987147" stroke-width="1"/>
+  <path d="M15 12v40" stroke="#6f3038" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="15" cy="18" r="2.2" fill="#987147"/>
+  <text x="38" y="41" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="-2" fill="#31261e">BA</text>
+</svg>
