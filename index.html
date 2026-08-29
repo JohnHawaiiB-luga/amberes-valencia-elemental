@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/><meta content="#eee4d3" name="theme-color"/><meta content="yes" name="apple-mobile-web-app-capable"/><meta content="default" name="apple-mobile-web-app-status-bar-style"/><title>AMBERES · Una respiración en 16 tiempos · V2.12</title><style>
+:root{--paper:#eee4d3;--paper2:#f6efe4;--ink:#28231e;--muted:#756b60;--line:rgba(40,35,30,.22);--accent:#987147;--deep:#31261e;--burgundy:#6f3038;--max:1180px;--wm:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27240%27%20height%3D%27240%27%20viewBox%3D%270%200%20240%20240%27%3E%0A%3Crect%20width%3D%27240%27%20height%3D%27240%27%20fill%3D%27none%27%2F%3E%0A%3Cg%20transform%3D%27rotate%28-27%20120%20120%29%27%3E%0A%3Ctext%20x%3D%27-45%27%20y%3D%2774%27%20font-family%3D%27Georgia%2C%20Times%20New%20Roman%2C%20serif%27%20font-size%3D%2711%27%20letter-spacing%3D%272.2%27%20fill%3D%27%2331261e%27%20fill-opacity%3D%270.11%27%3EBEGO%C3%91A%20ARLIN%20%C2%B7%20VALENCIA%20ELEMENTAL%20%C2%B7%202026%3C%2Ftext%3E%0A%3Ctext%20x%3D%27-5%27%20y%3D%27152%27%20font-family%3D%27Georgia%2C%20Times%20New%20Roman%2C%20serif%27%20font-size%3D%2711%27%20letter-spacing%3D%272.2%27%20fill%3D%27%2331261e%27%20fill-opacity%3D%270.11%27%3EBEGO%C3%91A%20ARLIN%20%C2%B7%20VALENCIA%20ELEMENTAL%20%C2%B7%202026%3C%2Ftext%3E%0A%3Ctext%20x%3D%27-45%27%20y%3D%27230%27%20font-family%3D%27Georgia%2C%20Times%20New%20Roman%2C%20serif%27%20font-size%3D%2711%27%20letter-spacing%3D%272.2%27%20fill%3D%27%2331261e%27%20fill-opacity%3D%270.11%27%3EBEGO%C3%91A%20ARLIN%20%C2%B7%20VALENCIA%20ELEMENTAL%20%C2%B7%202026%3C%2Ftext%3E%0A%3C%2Fg%3E%3C%2Fsvg%3E");--hero:url("assets/hero.webp");--art-01:url("assets/art-01.webp");--art-02:url("assets/art-02.webp");--art-03:url("assets/art-03.webp");--art-04:url("assets/art-04.webp");--art-05:url("assets/art-05.webp");--art-06:url("assets/art-06.webp");--art-07:url("assets/art-07.webp");--art-08:url("assets/art-08.webp");--art-09:url("assets/art-09.webp");--art-10:url("assets/art-10.webp");--art-11:url("assets/art-11.webp");--art-12:url("assets/art-12.webp");--art-13:url("assets/art-13.webp");--art-14:url("assets/art-14.webp");--art-15:url("assets/art-15.webp");--art-16:url("assets/art-16.webp")}
+*{box-sizing:border-box}html{scroll-behavior:smooth;background:var(--paper)}body{margin:0;background:var(--paper);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}h1,h2,h3,h4,.serif{font-family:"Iowan Old Style",Baskerville,Georgia,"Times New Roman",serif}button,summary{font:inherit}
+.cover{min-height:100svh;display:flex;align-items:center;border-bottom:1px solid var(--line);padding:max(36px,env(safe-area-inset-top)) 22px max(38px,env(safe-area-inset-bottom))}.cover-inner{width:min(100%,900px);margin:auto;text-align:center}.cover-hero{display:none;background-image:var(--hero);background-size:contain;background-repeat:no-repeat;background-position:center;aspect-ratio:1536/569}.kicker{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.16em;margin-bottom:24px;text-align:center;line-height:1.55}.kicker span{display:block}h1{font-weight:400;font-size:clamp(64px,18vw,124px);letter-spacing:-.055em;line-height:.82;margin:0}.subtitle{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(25px,6vw,45px);line-height:1.08;margin:18px 0 0}.coverquote{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(20px,4.4vw,29px);line-height:1.45;max-width:700px;margin:11vh auto 34px}.cta{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:14px 18px;border:1px solid var(--deep);background:var(--deep);color:#f8f1e6;font-size:12px;text-transform:uppercase;letter-spacing:.12em}
+.topnav{position:sticky;top:0;z-index:60;background:rgba(238,228,211,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}.topnav-inner{max-width:var(--max);margin:auto;padding:9px 18px;display:flex;justify-content:space-between;gap:18px;align-items:center}.brand{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:20px}.navlinks{display:flex;gap:17px;overflow:auto;scrollbar-width:none}.navlinks::-webkit-scrollbar{display:none}.navlinks a{white-space:nowrap;font-size:10px;text-transform:uppercase;letter-spacing:.11em;color:var(--muted);padding:8px 0;border-bottom:1px solid transparent}.navlinks a:hover,.navlinks a[aria-current="true"],.mobile-nav-panel a[aria-current="true"]{color:var(--ink);border-color:var(--accent)}.mobile-nav-trigger,.mobile-nav-panel{display:none}.mobile-nav-trigger{color:var(--burgundy);text-decoration:none}.mobile-counter{display:none;font-size:10px;letter-spacing:.12em;color:var(--muted)}.footer-credit-link{color:inherit;text-decoration:none;border-bottom:1px solid transparent}.footer-credit-link:hover,.footer-credit-link:focus-visible{color:var(--ink);border-bottom-color:var(--accent)}.menu-open{overflow:hidden}
+.v21-manifesto{max-width:var(--max);margin:auto;padding:42px 18px 22px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(260px,.9fr);gap:40px;align-items:end}.v21-manifesto h2{font-size:clamp(38px,7vw,64px);font-weight:400;line-height:.98;margin:0}.v21-manifesto p{margin:0;color:var(--muted);line-height:1.6}.v21-sequence{max-width:var(--max);margin:0 auto 42px;padding:18px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);color:var(--muted);font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(15px,2vw,19px);line-height:1.5}
+.section{max-width:var(--max);margin:auto;padding:58px 18px 72px;scroll-margin-top:86px}.sectionhead{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:end;padding-bottom:18px;border-bottom:1px solid var(--line)}.sectionhead h2{font-size:clamp(36px,7vw,58px);font-weight:400;margin:0}.sectionhead p{margin:0;color:var(--muted);line-height:1.55}
+#ver-las-16{padding-top:48px}.v21-overview-group{padding:24px 0 34px;border-bottom:1px solid var(--line)}.v21-overview-group>header{display:flex;gap:18px;align-items:baseline;margin-bottom:18px}.v21-overview-group>header>span{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:34px;color:var(--accent)}.v21-overview-group h3{font-size:20px;font-weight:400;margin:0}.v21-overview-group header p{margin:3px 0 0;color:var(--muted);font-size:13px}.v21-overview-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.v21-overview-card{min-width:0;display:grid;grid-template-rows:220px auto;border:1px solid var(--line);background:rgba(246,239,228,.38);transition:transform .25s ease,border-color .25s ease}.v21-overview-card:hover{border-color:var(--accent);transform:translateY(-2px)}.v21-thumb,.v21-art,.v21-rel-img,.v21-eco-img,.v21-collection-img,.v21-zoom-art{display:block;position:relative;overflow:hidden;background-image:var(--wm),var(--art);background-repeat:repeat,no-repeat;background-position:center,center;background-size:240px 240px,contain;background-color:var(--paper2);background-blend-mode:multiply,normal;user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}.v21-overview-caption{padding:12px 12px 14px;display:grid;gap:3px}.v21-overview-caption b{font-size:9px;font-weight:500;letter-spacing:.12em;color:var(--muted)}.v21-overview-caption strong{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:18px;font-weight:400;line-height:1.1}.v21-overview-caption em{font-family:"Iowan Old Style",Baskerville,Georgia,serif;color:var(--accent);font-style:normal;font-size:14px;line-height:1.2}
+#v21-recorrido{scroll-margin-top:76px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.v21-track{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none;background:var(--paper)}.v21-track::-webkit-scrollbar{display:none}.v21-slide{flex:0 0 100vw;min-height:calc(100svh - 58px);scroll-snap-align:start;scroll-snap-stop:always;position:relative}.v21-chapter{display:flex;align-items:center;justify-content:center;padding:48px 24px}.v21-chapter-inner{width:min(100%,920px);text-align:center}.v21-chapter-inner>span{display:block;font-family:"Iowan Old Style",Baskerville,Georgia,serif;color:var(--accent);font-size:clamp(54px,12vw,110px);line-height:.8}.v21-chapter h2{font-size:clamp(42px,8vw,82px);font-weight:400;line-height:.94;margin:24px 0 14px}.v21-chapter p{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(22px,4vw,34px);margin:0}.v21-chapter small{display:block;color:var(--muted);letter-spacing:.06em;margin-top:30px;line-height:1.55}.v21-enter{display:inline-flex;margin-top:34px;min-height:46px;align-items:center;border:1px solid var(--line);padding:11px 16px;font-size:10px;letter-spacing:.12em}
+.v21-time{overflow-y:auto}.v21-time-shell{min-height:calc(100svh - 58px);width:min(100%,1200px);margin:auto;padding:26px 24px max(24px,env(safe-area-inset-bottom));display:grid;grid-template-rows:auto minmax(320px,1fr) auto auto;align-items:center}.v21-time-head{display:flex;justify-content:space-between;gap:16px;color:var(--muted);font-size:10px;letter-spacing:.13em;text-transform:uppercase;padding-bottom:12px}.v21-art-link{min-height:0;height:100%;display:flex;align-items:center;justify-content:center;cursor:zoom-in}.v21-art{width:100%;height:100%;min-height:320px;max-height:64svh}.v21-time-copy{text-align:center;padding:18px 12px 10px}.v21-time-copy h2{font-size:clamp(34px,6vw,64px);font-weight:400;line-height:1;margin:0}.v21-time-copy p{font-family:"Iowan Old Style",Baskerville,Georgia,serif;color:var(--accent);font-size:clamp(18px,2.8vw,25px);margin:9px 0 0}.v21-time-controls{width:min(100%,650px);margin:0 auto;display:grid;grid-template-columns:64px 1fr 64px;gap:10px;padding-top:10px}.v21-time-controls>a,.v21-time-controls summary{min-height:48px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;background:transparent;cursor:pointer}.v21-arrow{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:28px}.v21-info-fallback{position:relative}.v21-info-fallback summary{list-style:none;font-size:10px;letter-spacing:.12em}.v21-info-fallback summary::-webkit-details-marker{display:none}.v21-info-body{margin-top:12px;border:1px solid var(--line);background:var(--paper2);padding:22px;text-align:left}.v21-info-body h3{font-size:32px;font-weight:400;margin:8px 0 5px}.v21-info-movement{font-size:9px;letter-spacing:.14em;color:var(--muted)}.v21-info-role{font-family:"Iowan Old Style",Baskerville,Georgia,serif;color:var(--accent);font-size:18px;margin:0 0 18px}.v21-reading{line-height:1.7;margin:0;max-width:52ch}.v21-info-close{position:absolute;right:14px;top:14px;border:0;background:none;font-size:28px;cursor:pointer}.v21-rel-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.v21-rel-tags span{border:1px solid var(--line);padding:7px 8px;font-size:9px;letter-spacing:.09em}.muted-tag{color:var(--muted)}.v21-chain{margin-top:26px;border-top:1px solid var(--line);padding-top:16px;display:grid;gap:14px}.v21-chain-item{display:grid;grid-template-columns:82px 1fr;gap:12px}.v21-chain-item>span{font-size:9px;letter-spacing:.12em;color:var(--muted)}.v21-chain-item strong{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-weight:400;font-size:17px}.v21-chain-item em{display:block;font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-style:normal;color:var(--accent);font-size:14px;margin-top:2px}.v21-chain-item.current{padding:12px 0;border-top:1px solid rgba(40,35,30,.12);border-bottom:1px solid rgba(40,35,30,.12)}
+/* Spatial rhythm, not four separate palettes */.movement-1.v21-time-shell,.movement-1 .v21-time-shell{padding-left:clamp(24px,7vw,90px);padding-right:clamp(24px,7vw,90px)}.movement-2 .v21-art{max-width:88%;margin:auto}.movement-2 .v21-time-shell{padding-top:18px;padding-bottom:18px}.movement-3 .v21-time-copy{text-align:left;width:min(100%,960px);margin:auto}.movement-3 .v21-art{max-width:94%;margin-left:auto;margin-right:0}.movement-3 .v21-time-head{border-bottom:2px solid var(--accent)}.movement-4 .v21-time-shell{padding-left:clamp(24px,9vw,120px);padding-right:clamp(24px,9vw,120px)}.movement-4 .v21-time-copy{padding-top:28px}
+.v21-zoom-target{position:fixed;inset:0;z-index:200;background:#1c1815;padding:max(62px,env(safe-area-inset-top)) 18px max(18px,env(safe-area-inset-bottom));display:none;align-items:center;justify-content:center}.v21-zoom-target:target{display:flex}.v21-zoom-art{width:100%;height:100%;background-color:transparent}.v21-zoom-close{position:absolute;top:max(16px,env(safe-area-inset-top));right:18px;color:white;border:1px solid rgba(255,255,255,.35);padding:10px 13px;font-size:10px;letter-spacing:.1em}
+.v21-filterbar{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 18px}.v21-filterbar button{appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);min-height:42px;padding:10px 12px;font-size:10px;letter-spacing:.11em;cursor:pointer}.v21-filterbar button[aria-pressed="true"]{background:var(--deep);border-color:var(--deep);color:#f8f1e6}.v21-rel-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.v21-rel-card{border-top:1px solid var(--line);padding-top:10px;display:grid;gap:4px;transition:opacity .2s ease,transform .2s ease}.v21-rel-img{aspect-ratio:4/3;margin-bottom:7px}.v21-rel-card>b{font-size:9px;color:var(--muted);font-weight:500}.v21-rel-card>strong{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:18px;font-weight:400}.v21-rel-card>div{display:flex;gap:5px;flex-wrap:wrap;margin-top:5px}.v21-rel-card>div span{font-size:8px;letter-spacing:.08em;border:1px solid var(--line);padding:5px 6px}.v21-dimmed{opacity:.16;transform:scale(.985)}
+.v21-eco-axis{border-top:1px solid var(--line);padding:20px 0}.v21-eco-axis h3{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:10px;letter-spacing:.14em;font-weight:500;margin:0 0 14px}.v21-eco-axis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.v21-eco-card{display:grid;grid-template-columns:120px 42px 1fr;gap:12px;align-items:center}.v21-eco-img{width:120px;aspect-ratio:4/3}.v21-eco-card>b{color:var(--accent);font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-weight:400;font-size:20px}.v21-eco-card>strong{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-weight:400;font-size:20px}.v21-eco-card p{grid-column:3;margin:0;color:var(--muted);font-size:13px;line-height:1.5}.v21-eco-empty{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.v21-collection{display:grid;grid-template-columns:minmax(260px,.8fr) auto minmax(0,1.2fr);gap:30px;align-items:start;margin-top:34px}.v21-32 h3,.v21-16 h3{font-size:30px;font-weight:400;margin:0 0 5px}.v21-32 p,.v21-16>p{color:var(--muted);margin:0 0 18px;line-height:1.5}.series-groups{display:grid;gap:14px;max-width:420px;width:100%}.series-group{position:relative;border:1px solid var(--line);padding:14px 12px 12px;background:rgba(255,255,255,.12);max-width:100%;overflow:hidden}.series-group .series-caption{margin:0 0 10px;text-align:center;font-size:10px;letter-spacing:.12em;color:var(--muted)}.dots{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;width:100%}.dots span{aspect-ratio:1;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;min-width:0;width:100%}.dots span.amberes-selected{background:#e1ad5a;border-color:#b9823f;color:var(--deep);font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(13px,1.5vw,19px);font-weight:600;line-height:1}.amberes-dot-legend{display:flex;align-items:center;gap:9px;margin-top:15px;color:var(--muted);font-size:11px;letter-spacing:.06em}.amberes-dot-legend .legend-dot{width:24px;height:24px;flex:0 0 24px;border-radius:50%;display:grid;place-items:center;background:#e1ad5a;border:1px solid #b9823f;color:var(--deep);font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:13px;font-weight:600}.v21-collection-arrow{font-family:"Iowan Old Style",Baskerville,Georgia,serif;color:var(--accent);font-size:46px;padding-top:48px;display:flex;align-items:flex-start;justify-content:center;min-width:0}.v21-16 section{border-top:1px solid var(--line);padding:12px 0 18px;width:100%;overflow:hidden}.v21-16 h4{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:10px;font-weight:500;letter-spacing:.12em;color:var(--muted);margin:0 0 10px}.v21-collection-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;width:100%}.v21-collection-card{display:grid;gap:5px;min-width:0;width:100%}.v21-collection-img{aspect-ratio:4/3;border:1px solid var(--line);width:100%;max-width:100%}.v21-collection-card b{font-size:8px;color:var(--accent)}.v21-collection-card strong{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:13px;font-weight:400;line-height:1.15;overflow-wrap:anywhere}.integrity{margin-top:24px;border-left:2px solid var(--accent);padding:13px 15px;background:rgba(246,239,228,.58);font-size:13px;line-height:1.6;max-width:100%}
+
+.selection-outside{margin-top:34px;padding:20px 0 2px;border-top:1px solid var(--line);display:grid;gap:6px}.selection-outside strong{font-size:10px;letter-spacing:.14em;font-weight:600}.selection-outside span{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:18px;line-height:1.35;color:var(--muted)}
+.closing{min-height:84svh;display:flex;align-items:center;border-top:1px solid var(--line);padding:70px 22px;scroll-margin-top:72px}.closing-inner{width:min(100%,920px);margin:auto;text-align:center;display:flex;flex-direction:column;align-items:center}.closing .n{font-size:11px;text-transform:uppercase;letter-spacing:.14em;color:var(--muted)}.closing p{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:clamp(30px,6vw,55px);line-height:1.17;margin:24px 0 36px;max-width:14ch}.closinglinks{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.quiet{display:inline-flex;min-height:44px;align-items:center;justify-content:center;border:1px solid var(--line);padding:11px 13px;font-size:10px;text-transform:uppercase;letter-spacing:.1em}.footer{border-top:1px solid var(--line);padding:28px 18px max(28px,env(safe-area-inset-bottom));text-align:center;color:var(--muted);font-size:11px;display:flex;flex-direction:column;align-items:center;gap:6px}
+.js .v21-info-fallback[open] .v21-info-body{position:fixed;z-index:150;top:0;right:0;bottom:0;width:min(42vw,520px);margin:0;background:var(--paper2);border-left:1px solid var(--line);border-top:0;padding:max(74px,calc(env(safe-area-inset-top) + 54px)) 26px 42px;overflow:auto;box-shadow:-18px 0 60px rgba(40,35,30,.14)}.js .v21-info-close{display:block!important}.js .v21-track{touch-action:pan-y}
+@media(max-width:780px){.cover{min-height:auto;align-items:flex-start;padding:max(12px,env(safe-area-inset-top)) 22px 42px}.cover-inner{margin:0 auto}.cover-hero{display:block;margin:0 -22px 26px;width:calc(100% + 44px)}.coverquote{margin-top:64px}.desktop-nav{display:none}.topnav-inner{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:8px 14px}.brand{justify-self:start;font-size:18px}.mobile-counter{display:block;justify-self:center}.mobile-nav-trigger{display:block;justify-self:end;font-size:22px;font-weight:600;line-height:1;padding:8px;color:var(--burgundy);border:0;background:transparent}.mobile-nav-panel{display:none;position:fixed;z-index:90;inset:calc(48px + env(safe-area-inset-top)) 0 auto;background:var(--paper2);border-bottom:1px solid var(--line);padding:12px 18px 22px}.mobile-nav-panel:target,.mobile-nav-panel.is-open{display:grid}.mobile-nav-panel a,.mobile-nav-panel button{padding:14px 0;border-bottom:1px solid var(--line);font-size:10px;letter-spacing:.11em;background:none;border-left:0;border-right:0;border-top:0;text-align:left;color:inherit}.mobile-nav-panel .mobile-nav-close{color:var(--burgundy);text-align:right;border-bottom:0;padding-top:4px}.v21-manifesto{grid-template-columns:1fr;gap:14px;padding-top:34px}.sectionhead{grid-template-columns:1fr;gap:10px}.v21-overview-grid{grid-template-columns:1fr;gap:10px}.v21-overview-card{grid-template-rows:220px auto}.v21-overview-caption strong{font-size:15px}.v21-overview-caption em{font-size:12px}.v21-slide{min-height:calc(100svh - 48px)}.v21-time-shell{min-height:calc(100svh - 48px);padding:14px 14px max(14px,env(safe-area-inset-bottom));grid-template-rows:auto minmax(270px,1fr) auto auto}.v21-art{min-height:270px;max-height:58svh}.v21-time-copy{padding-top:12px}.v21-time-copy h2{font-size:clamp(30px,9vw,48px)}.v21-time-controls{grid-template-columns:54px 1fr 54px}.v21-info-body{padding:18px}.js .v21-info-fallback[open] .v21-info-body{top:auto;left:0;right:0;bottom:0;width:100%;height:min(76svh,680px);padding:56px 20px max(30px,env(safe-area-inset-bottom));border-top:1px solid var(--line);border-left:0;box-shadow:0 -18px 50px rgba(40,35,30,.14)}.v21-rel-grid{grid-template-columns:1fr 1fr;gap:9px}.v21-eco-axis-grid{grid-template-columns:1fr}.v21-eco-card{grid-template-columns:92px 34px 1fr}.v21-eco-img{width:92px}.v21-eco-card>strong{font-size:17px}.v21-eco-card p{grid-column:3}.v21-collection{display:block;overflow-x:clip}.v21-32,.v21-16,.v21-collection-arrow,.integrity{width:100%;max-width:100%;min-width:0}.series-groups{max-width:none}.series-group{padding:14px 10px 12px}.series-group .series-caption{font-size:11px}.dots{grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.amberes-dot-legend{flex-wrap:wrap}.v21-collection-arrow{display:flex;justify-content:center;align-items:center;transform:none;padding:6px 0 2px;font-size:40px}.v21-16 section{width:100%;overflow:hidden}.v21-collection-4{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.v21-collection-card{min-width:0}.v21-collection-card strong{font-size:15px}.v21-collection-img{aspect-ratio:3/4}.movement-2 .v21-art,.movement-3 .v21-art{max-width:100%}.movement-3 .v21-time-copy{text-align:left}.selection-outside span{font-size:17px}}
+@media(max-width:420px){.v21-overview-grid{grid-template-columns:1fr}.v21-overview-card{grid-template-rows:200px auto}.v21-rel-grid{grid-template-columns:1fr}.v21-collection-4{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.v21-overview-card,.v21-rel-card{transition:none!important}}
+
+:root{--ve-02:url("assets/ve-02.webp");--ve-03:url("assets/ve-03.webp");--ve-05:url("assets/ve-05.webp");--ve-07:url("assets/ve-07.webp");--ve-10:url("assets/ve-10.webp");--ve-13:url("assets/ve-13.webp");--ve-14:url("assets/ve-14.webp");--ve-16:url("assets/ve-16.webp");--ve-18:url("assets/ve-18.webp");--ve-21:url("assets/ve-21.webp");--ve-23:url("assets/ve-23.webp");--ve-24:url("assets/ve-24.webp");--ve-25:url("assets/ve-25.webp");--ve-27:url("assets/ve-27.webp");--ve-29:url("assets/ve-29.webp");--ve-32:url("assets/ve-32.webp")}
+.ve-outside-gallery{margin-top:28px;display:grid;gap:34px}.ve-outside-series{padding-top:14px;border-top:1px solid var(--line)}.ve-outside-series h4{margin:0 0 12px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:10px;font-weight:500;letter-spacing:.12em;color:var(--muted)}.ve-outside-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.ve-outside-card{display:grid;gap:6px;min-width:0}.ve-outside-img{display:block;aspect-ratio:3/4;border:1px solid var(--line);background-image:var(--art);background-repeat:no-repeat;background-position:center;background-size:contain;background-color:var(--paper2);user-select:none;-webkit-user-drag:none;-webkit-touch-callout:none}.ve-outside-card b{font-size:9px;font-weight:500;letter-spacing:.1em;color:var(--accent)}.ve-outside-card strong{font-family:"Iowan Old Style",Baskerville,Georgia,serif;font-size:15px;font-weight:400;line-height:1.15}.ve-collection-complete{margin-top:28px;padding:16px 0 0;border-top:1px solid rgba(40,35,30,.12);font-size:10px;letter-spacing:.14em;color:var(--muted)}
+@media(max-width:780px){.ve-outside-gallery{gap:28px}.ve-outside-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.ve-outside-card strong{font-size:15px}}
+@media(max-width:420px){.ve-outside-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.ve-outside-img{aspect-ratio:3/4}.ve-outside-card strong{font-size:14px}}
+</style></head>
+<body>
+<section class="cover" id="portada"><div class="cover-inner"><div aria-label="Imagen de portada de Amberes" class="cover-hero" role="img"></div><div class="kicker"><span>EXPO VALENCIA ELEMENTAL</span><span>BEGOÑA ARLIN 2026</span></div><h1>AMBERES</h1><div class="subtitle">Una respiración en 16 tiempos</div><p class="coverquote">Una exposición no es una suma de obras. Es una forma de ordenar una experiencia.</p><a class="cta" href="#tiempo-01">INICIAR RECORRIDO</a></div></section>
+<nav aria-label="Navegación principal" class="topnav"><div class="topnav-inner"><a class="brand" href="#portada">AMBERES</a><span class="mobile-counter">16 TIEMPOS</span><div class="navlinks desktop-nav"><a href="#capitulo-1">RESPIRACIÓN</a><a href="#ver-las-16">16 OBRAS</a><a href="#coleccion">32 → 16</a></div><a aria-controls="mobile-menu" aria-expanded="false" aria-label="Abrir menú" class="mobile-nav-trigger" href="#mobile-menu">☰</a><nav aria-label="Navegación móvil" class="mobile-nav-panel" id="mobile-menu"><a aria-label="Cerrar menú" class="mobile-nav-close" href="#cerrar-menu">× CERRAR</a><a href="#capitulo-1">RESPIRACIÓN</a><a href="#ver-las-16">16 OBRAS</a><a href="#coleccion">32 → 16</a><a href="#portada">PORTADA</a></nav></div></nav>
+<section class="v21-manifesto"><h2>Una sola respiración.<br/>Dieciséis tiempos.</h2><p>La exposición avanza por apertura, aproximación, materia, cotidiano, recogimiento, estructura, densificación, desplazamiento, activación, ruptura, expansión, residuo, reapertura, eco, distancia y cierre.</p></section>
+<div class="v21-sequence">Apertura → aproximación → materia → cotidiano → recogimiento → estructura → densificación → desplazamiento → activación → ruptura → expansión → residuo → reapertura → eco → distancia → cierre.</div>
+<section class="section" id="ver-las-16"><div class="sectionhead"><h2>Ver las 16</h2><p>La exposición completa, organizada por movimientos. Cada obra es una entrada directa al recorrido.</p></div><section class="v21-overview-group movement-1">
+<header><span>I</span><div><h3>ESENCIA / UMBRAL</h3><p>La ciudad entra en la sala</p></div></header>
+<div class="v21-overview-grid"><a aria-label="Abrir La luz de la Albufera" class="v21-overview-card movement-1" href="#tiempo-01">
+<span aria-label="La luz de la Albufera, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-01)"></span>
+<span class="v21-overview-caption"><b>01 / 16</b><strong>La luz de la Albufera</strong><em>abre el horizonte</em></span>
+</a><a aria-label="Abrir Naranjos de Valencia" class="v21-overview-card movement-1" href="#tiempo-02">
+<span aria-label="Naranjos de Valencia, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-02)"></span>
+<span class="v21-overview-caption"><b>02 / 16</b><strong>Naranjos de Valencia</strong><em>acerca la materia viva</em></span>
+</a><a aria-label="Abrir Azulejos de mi tierra" class="v21-overview-card movement-1" href="#tiempo-03">
+<span aria-label="Azulejos de mi tierra, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-03)"></span>
+<span class="v21-overview-caption"><b>03 / 16</b><strong>Azulejos de mi tierra</strong><em>fija la memoria en la superficie</em></span>
+</a><a aria-label="Abrir Capazo en el Mercado" class="v21-overview-card movement-1" href="#tiempo-04">
+<span aria-label="Capazo en el Mercado, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-04)"></span>
+<span class="v21-overview-caption"><b>04 / 16</b><strong>Capazo en el Mercado</strong><em>devuelve la ciudad a la escala cotidiana</em></span>
+</a></div>
+</section><section class="v21-overview-group movement-2">
+<header><span>II</span><div><h3>PENUMBRA / RITMO LENTO</h3><p>Amberes reconoce su propia luz</p></div></header>
+<div class="v21-overview-grid"><a aria-label="Abrir Patio en Penumbra" class="v21-overview-card movement-2" href="#tiempo-05">
+<span aria-label="Patio en Penumbra, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-05)"></span>
+<span class="v21-overview-caption"><b>05 / 16</b><strong>Patio en Penumbra</strong><em>recoge</em></span>
+</a><a aria-label="Abrir Sombra de Persiana" class="v21-overview-card movement-2" href="#tiempo-06">
+<span aria-label="Sombra de Persiana, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-06)"></span>
+<span class="v21-overview-caption"><b>06 / 16</b><strong>Sombra de Persiana</strong><em>ordena la luz</em></span>
+</a><a aria-label="Abrir Atardecer en el Carmen" class="v21-overview-card movement-2" href="#tiempo-07">
+<span aria-label="Atardecer en el Carmen, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-07)"></span>
+<span class="v21-overview-caption"><b>07 / 16</b><strong>Atardecer en el Carmen</strong><em>densifica la atmósfera</em></span>
+</a><a aria-label="Abrir Calle del Atardecer" class="v21-overview-card movement-2" href="#tiempo-08">
+<span aria-label="Calle del Atardecer, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-08)"></span>
+<span class="v21-overview-caption"><b>08 / 16</b><strong>Calle del Atardecer</strong><em>hace avanzar la mirada</em></span>
+</a></div>
+</section><section class="v21-overview-group movement-3">
+<header><span>III</span><div><h3>IRRUPCIÓN / FUEGO</h3><p>La energía irrumpe</p></div></header>
+<div class="v21-overview-grid"><a aria-label="Abrir Chispa sobre la ciudad" class="v21-overview-card movement-3" href="#tiempo-09">
+<span aria-label="Chispa sobre la ciudad, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-09)"></span>
+<span class="v21-overview-caption"><b>09 / 16</b><strong>Chispa sobre la ciudad</strong><em>activa la tensión</em></span>
+</a><a aria-label="Abrir Rostro de ninot" class="v21-overview-card movement-3" href="#tiempo-10">
+<span aria-label="Rostro de ninot, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-10)"></span>
+<span class="v21-overview-caption"><b>10 / 16</b><strong>Rostro de ninot</strong><em>introduce la ruptura figurativa</em></span>
+</a><a aria-label="Abrir Pólvora" class="v21-overview-card movement-3" href="#tiempo-11">
+<span aria-label="Pólvora, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-11)"></span>
+<span class="v21-overview-caption"><b>11 / 16</b><strong>Pólvora</strong><em>expande la energía</em></span>
+</a><a aria-label="Abrir Después del humo" class="v21-overview-card movement-3" href="#tiempo-12">
+<span aria-label="Después del humo, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-12)"></span>
+<span class="v21-overview-caption"><b>12 / 16</b><strong>Después del humo</strong><em>deja hablar al resto</em></span>
+</a></div>
+</section><section class="v21-overview-group movement-4">
+<header><span>IV</span><div><h3>APERTURA / LEVANTE</h3><p>La exposición vuelve a respirar</p></div></header>
+<div class="v21-overview-grid"><a aria-label="Abrir Paseo marítimo" class="v21-overview-card movement-4" href="#tiempo-13">
+<span aria-label="Paseo marítimo, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-13)"></span>
+<span class="v21-overview-caption"><b>13 / 16</b><strong>Paseo marítimo</strong><em>vuelve a abrir el aire</em></span>
+</a><a aria-label="Abrir Suelo hidráulico antiguo" class="v21-overview-card movement-4" href="#tiempo-14">
+<span aria-label="Suelo hidráulico antiguo, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-14)"></span>
+<span class="v21-overview-caption"><b>14 / 16</b><strong>Suelo hidráulico antiguo</strong><em>hace que Amberes entre en la colección</em></span>
+</a><a aria-label="Abrir Puerto en la niebla" class="v21-overview-card movement-4" href="#tiempo-15">
+<span aria-label="Puerto en la niebla, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-15)"></span>
+<span class="v21-overview-caption"><b>15 / 16</b><strong>Puerto en la niebla</strong><em>aleja el foco</em></span>
+</a><a aria-label="Abrir Mar de invierno" class="v21-overview-card movement-4" href="#tiempo-16">
+<span aria-label="Mar de invierno, obra de Begoña Arlin" class="v21-thumb" role="img" style="--art:var(--art-16)"></span>
+<span class="v21-overview-caption"><b>16 / 16</b><strong>Mar de invierno</strong><em>cierra con horizonte físico</em></span>
+</a></div>
+</section></section>
+<section aria-label="Recorrido de 16 tiempos" id="v21-recorrido"><div class="v21-track" tabindex="0"><article aria-labelledby="chapter-1-title" class="v21-slide v21-chapter movement-1" data-slide-kind="chapter" id="capitulo-1">
+<div class="v21-chapter-inner"><span>I</span><h2 id="chapter-1-title">ESENCIA / UMBRAL</h2><p>La ciudad entra en la sala</p><small>Horizonte → naturaleza → materia → vida cotidiana</small><a class="v21-enter" href="#tiempo-01">ENTRAR EN I</a></div>
+</article><article aria-labelledby="title-01" class="v21-slide v21-time movement-1" data-time="1" data-title="La luz de la Albufera" id="tiempo-01">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>01 / 16</span><span>I · ESENCIA / UMBRAL</span></div>
+<a aria-label="Ampliar La luz de la Albufera" class="v21-art-link" href="#zoom-01">
+<span aria-label="La luz de la Albufera, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-01)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-01">La luz de la Albufera</h2><p>abre el horizonte</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#portada">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">I · ESENCIA / UMBRAL</span>
+<h3>La luz de la Albufera</h3>
+<p class="v21-info-role">abre el horizonte</p>
+<p class="v21-reading">Abre la exposición con distancia, aire y horizonte frente a la densidad material del interior.</p>
+<div class="v21-rel-tags"><span>RESPIRACIÓN</span></div>
+<div class="v21-chain"><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>01 · La luz de la Albufera</strong><em>abre el horizonte</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>02 · Naranjos de Valencia</strong><em>acerca la materia viva</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-02">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-02" class="v21-slide v21-time movement-1" data-time="2" data-title="Naranjos de Valencia" id="tiempo-02">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>02 / 16</span><span>I · ESENCIA / UMBRAL</span></div>
+<a aria-label="Ampliar Naranjos de Valencia" class="v21-art-link" href="#zoom-02">
+<span aria-label="Naranjos de Valencia, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-02)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-02">Naranjos de Valencia</h2><p>acerca la materia viva</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-01">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">I · ESENCIA / UMBRAL</span>
+<h3>Naranjos de Valencia</h3>
+<p class="v21-info-role">acerca la materia viva</p>
+<p class="v21-reading">Acerca la experiencia y entra en correspondencia con los tonos miel, dorados y terrosos de Amberes.</p>
+<div class="v21-rel-tags"><span>RESONANCIA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>01 · La luz de la Albufera</strong><em>abre el horizonte</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>02 · Naranjos de Valencia</strong><em>acerca la materia viva</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>03 · Azulejos de mi tierra</strong><em>fija la memoria en la superficie</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-03">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-03" class="v21-slide v21-time movement-1" data-time="3" data-title="Azulejos de mi tierra" id="tiempo-03">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>03 / 16</span><span>I · ESENCIA / UMBRAL</span></div>
+<a aria-label="Ampliar Azulejos de mi tierra" class="v21-art-link" href="#zoom-03">
+<span aria-label="Azulejos de mi tierra, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-03)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-03">Azulejos de mi tierra</h2><p>fija la memoria en la superficie</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-02">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">I · ESENCIA / UMBRAL</span>
+<h3>Azulejos de mi tierra</h3>
+<p class="v21-info-role">fija la memoria en la superficie</p>
+<p class="v21-reading">Hace que la ciudad pase de atmósfera a materia construida: textura, superficie y memoria arquitectónica.</p>
+<div class="v21-rel-tags"><span>ANCLAJE</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>02 · Naranjos de Valencia</strong><em>acerca la materia viva</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>03 · Azulejos de mi tierra</strong><em>fija la memoria en la superficie</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>04 · Capazo en el Mercado</strong><em>devuelve la ciudad a la escala cotidiana</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-04">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-04" class="v21-slide v21-time movement-1" data-time="4" data-title="Capazo en el Mercado" id="tiempo-04">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>04 / 16</span><span>I · ESENCIA / UMBRAL</span></div>
+<a aria-label="Ampliar Capazo en el Mercado" class="v21-art-link" href="#zoom-04">
+<span aria-label="Capazo en el Mercado, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-04)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-04">Capazo en el Mercado</h2><p>devuelve la ciudad a la escala cotidiana</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-03">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">I · ESENCIA / UMBRAL</span>
+<h3>Capazo en el Mercado</h3>
+<p class="v21-info-role">devuelve la ciudad a la escala cotidiana</p>
+<p class="v21-reading">Introduce gesto humano indirecto, intercambio, costumbre y proximidad; el relato desciende a una escala íntima.</p>
+<div class="v21-rel-tags"><span>TRANSICIÓN</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>03 · Azulejos de mi tierra</strong><em>fija la memoria en la superficie</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>04 · Capazo en el Mercado</strong><em>devuelve la ciudad a la escala cotidiana</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>05 · Patio en Penumbra</strong><em>recoge</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#capitulo-2">→</a>
+</div>
+</div>
+</article><article aria-labelledby="chapter-2-title" class="v21-slide v21-chapter movement-2" data-slide-kind="chapter" id="capitulo-2">
+<div class="v21-chapter-inner"><span>II</span><h2 id="chapter-2-title">PENUMBRA / RITMO LENTO</h2><p>Amberes reconoce su propia luz</p><small>Intimidad → sombra → atardecer → recorrido</small><a class="v21-enter" href="#tiempo-05">ENTRAR EN II</a></div>
+</article><article aria-labelledby="title-05" class="v21-slide v21-time movement-2" data-time="5" data-title="Patio en Penumbra" id="tiempo-05">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>05 / 16</span><span>II · PENUMBRA / RITMO LENTO</span></div>
+<a aria-label="Ampliar Patio en Penumbra" class="v21-art-link" href="#zoom-05">
+<span aria-label="Patio en Penumbra, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-05)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-05">Patio en Penumbra</h2><p>recoge</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-04">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">II · PENUMBRA / RITMO LENTO</span>
+<h3>Patio en Penumbra</h3>
+<p class="v21-info-role">recoge</p>
+<p class="v21-reading">Funciona como umbral interior y espacio de recogimiento visual. Contiene, pausa y baja el volumen.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>04 · Capazo en el Mercado</strong><em>devuelve la ciudad a la escala cotidiana</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>05 · Patio en Penumbra</strong><em>recoge</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>06 · Sombra de Persiana</strong><em>ordena la luz</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-06">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-06" class="v21-slide v21-time movement-2" data-time="6" data-title="Sombra de Persiana" id="tiempo-06">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>06 / 16</span><span>II · PENUMBRA / RITMO LENTO</span></div>
+<a aria-label="Ampliar Sombra de Persiana" class="v21-art-link" href="#zoom-06">
+<span aria-label="Sombra de Persiana, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-06)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-06">Sombra de Persiana</h2><p>ordena la luz</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-05">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">II · PENUMBRA / RITMO LENTO</span>
+<h3>Sombra de Persiana</h3>
+<p class="v21-info-role">ordena la luz</p>
+<p class="v21-reading">La luz deja de ser iluminación y pasa a estructurar la imagen: baja, filtrada y puntual.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>05 · Patio en Penumbra</strong><em>recoge</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>06 · Sombra de Persiana</strong><em>ordena la luz</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>07 · Atardecer en el Carmen</strong><em>densifica la atmósfera</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-07">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-07" class="v21-slide v21-time movement-2" data-time="7" data-title="Atardecer en el Carmen" id="tiempo-07">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>07 / 16</span><span>II · PENUMBRA / RITMO LENTO</span></div>
+<a aria-label="Ampliar Atardecer en el Carmen" class="v21-art-link" href="#zoom-07">
+<span aria-label="Atardecer en el Carmen, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-07)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-07">Atardecer en el Carmen</h2><p>densifica la atmósfera</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-06">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">II · PENUMBRA / RITMO LENTO</span>
+<h3>Atardecer en el Carmen</h3>
+<p class="v21-info-role">densifica la atmósfera</p>
+<p class="v21-reading">Da presencia al movimiento sin romper la contención y conecta con la dimensión nocturna de Amberes.</p>
+<div class="v21-rel-tags"><span>ANCLAJE</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>06 · Sombra de Persiana</strong><em>ordena la luz</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>07 · Atardecer en el Carmen</strong><em>densifica la atmósfera</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>08 · Calle del Atardecer</strong><em>hace avanzar la mirada</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-08">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-08" class="v21-slide v21-time movement-2" data-time="8" data-title="Calle del Atardecer" id="tiempo-08">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>08 / 16</span><span>II · PENUMBRA / RITMO LENTO</span></div>
+<a aria-label="Ampliar Calle del Atardecer" class="v21-art-link" href="#zoom-08">
+<span aria-label="Calle del Atardecer, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-08)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-08">Calle del Atardecer</h2><p>hace avanzar la mirada</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-07">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">II · PENUMBRA / RITMO LENTO</span>
+<h3>Calle del Atardecer</h3>
+<p class="v21-info-role">hace avanzar la mirada</p>
+<p class="v21-reading">Introduce profundidad y desplazamiento; su recorrido encuentra eco en la llegada, la circulación y el encuentro.</p>
+<div class="v21-rel-tags"><span>TRANSICIÓN</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>07 · Atardecer en el Carmen</strong><em>densifica la atmósfera</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>08 · Calle del Atardecer</strong><em>hace avanzar la mirada</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>09 · Chispa sobre la ciudad</strong><em>activa la tensión</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#capitulo-3">→</a>
+</div>
+</div>
+</article><article aria-labelledby="chapter-3-title" class="v21-slide v21-chapter movement-3" data-slide-kind="chapter" id="capitulo-3">
+<div class="v21-chapter-inner"><span>III</span><h2 id="chapter-3-title">IRRUPCIÓN / FUEGO</h2><p>La energía irrumpe</p><small>Chispa → figura → estallido → residuo</small><a class="v21-enter" href="#tiempo-09">ENTRAR EN III</a></div>
+</article><article aria-labelledby="title-09" class="v21-slide v21-time movement-3" data-time="9" data-title="Chispa sobre la ciudad" id="tiempo-09">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>09 / 16</span><span>III · IRRUPCIÓN / FUEGO</span></div>
+<a aria-label="Ampliar Chispa sobre la ciudad" class="v21-art-link" href="#zoom-09">
+<span aria-label="Chispa sobre la ciudad, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-09)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-09">Chispa sobre la ciudad</h2><p>activa la tensión</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-08">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">III · IRRUPCIÓN / FUEGO</span>
+<h3>Chispa sobre la ciudad</h3>
+<p class="v21-info-role">activa la tensión</p>
+<p class="v21-reading">Activa el cambio sin estallar todavía. Conserva estructura urbana, pero introduce la señal que conduce al territorio fallero.</p>
+<div class="v21-rel-tags"><span>TRANSICIÓN</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>08 · Calle del Atardecer</strong><em>hace avanzar la mirada</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>09 · Chispa sobre la ciudad</strong><em>activa la tensión</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>10 · Rostro de ninot</strong><em>introduce la ruptura figurativa</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-10">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-10" class="v21-slide v21-time movement-3" data-time="10" data-title="Rostro de ninot" id="tiempo-10">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>10 / 16</span><span>III · IRRUPCIÓN / FUEGO</span></div>
+<a aria-label="Ampliar Rostro de ninot" class="v21-art-link" href="#zoom-10">
+<span aria-label="Rostro de ninot, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-10)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-10">Rostro de ninot</h2><p>introduce la ruptura figurativa</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-09">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">III · IRRUPCIÓN / FUEGO</span>
+<h3>Rostro de ninot</h3>
+<p class="v21-info-role">introduce la ruptura figurativa</p>
+<p class="v21-reading">Es el acontecimiento singular de la secuencia: introduce presencia figurativa, personaje, máscara y artificio.</p>
+<div class="v21-rel-tags"><span>RUPTURA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>09 · Chispa sobre la ciudad</strong><em>activa la tensión</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>10 · Rostro de ninot</strong><em>introduce la ruptura figurativa</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>11 · Pólvora</strong><em>expande la energía</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-11">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-11" class="v21-slide v21-time movement-3" data-time="11" data-title="Pólvora" id="tiempo-11">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>11 / 16</span><span>III · IRRUPCIÓN / FUEGO</span></div>
+<a aria-label="Ampliar Pólvora" class="v21-art-link" href="#zoom-11">
+<span aria-label="Pólvora, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-11)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-11">Pólvora</h2><p>expande la energía</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-10">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">III · IRRUPCIÓN / FUEGO</span>
+<h3>Pólvora</h3>
+<p class="v21-info-role">expande la energía</p>
+<p class="v21-reading">Convierte la pólvora en gesto abstracto: expansión, impacto, dispersión y vibración.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>10 · Rostro de ninot</strong><em>introduce la ruptura figurativa</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>11 · Pólvora</strong><em>expande la energía</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>12 · Después del humo</strong><em>deja hablar al resto</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-12">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-12" class="v21-slide v21-time movement-3" data-time="12" data-title="Después del humo" id="tiempo-12">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>12 / 16</span><span>III · IRRUPCIÓN / FUEGO</span></div>
+<a aria-label="Ampliar Después del humo" class="v21-art-link" href="#zoom-12">
+<span aria-label="Después del humo, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-12)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-12">Después del humo</h2><p>deja hablar al resto</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-11">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">III · IRRUPCIÓN / FUEGO</span>
+<h3>Después del humo</h3>
+<p class="v21-info-role">deja hablar al resto</p>
+<p class="v21-reading">La secuencia no termina en el estallido, sino en el después: residuo, memoria y recuperación del silencio.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>11 · Pólvora</strong><em>expande la energía</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>12 · Después del humo</strong><em>deja hablar al resto</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>13 · Paseo marítimo</strong><em>vuelve a abrir el aire</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#capitulo-4">→</a>
+</div>
+</div>
+</article><article aria-labelledby="chapter-4-title" class="v21-slide v21-chapter movement-4" data-slide-kind="chapter" id="capitulo-4">
+<div class="v21-chapter-inner"><span>IV</span><h2 id="chapter-4-title">APERTURA / LEVANTE</h2><p>La exposición vuelve a respirar</p><small>Movimiento de aire → eco material → niebla → mar</small><a class="v21-enter" href="#tiempo-13">ENTRAR EN IV</a></div>
+</article><article aria-labelledby="title-13" class="v21-slide v21-time movement-4" data-time="13" data-title="Paseo marítimo" id="tiempo-13">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>13 / 16</span><span>IV · APERTURA / LEVANTE</span></div>
+<a aria-label="Ampliar Paseo marítimo" class="v21-art-link" href="#zoom-13">
+<span aria-label="Paseo marítimo, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-13)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-13">Paseo marítimo</h2><p>vuelve a abrir el aire</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-12">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">IV · APERTURA / LEVANTE</span>
+<h3>Paseo marítimo</h3>
+<p class="v21-info-role">vuelve a abrir el aire</p>
+<p class="v21-reading">Reintroduce exterior y circulación de aire después del humo. La exposición comienza a descomprimirse.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>12 · Después del humo</strong><em>deja hablar al resto</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>13 · Paseo marítimo</strong><em>vuelve a abrir el aire</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>14 · Suelo hidráulico antiguo</strong><em>hace que Amberes entre en la colección</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-14">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-14" class="v21-slide v21-time movement-4" data-time="14" data-title="Suelo hidráulico antiguo" id="tiempo-14">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>14 / 16</span><span>IV · APERTURA / LEVANTE</span></div>
+<a aria-label="Ampliar Suelo hidráulico antiguo" class="v21-art-link" href="#zoom-14">
+<span aria-label="Suelo hidráulico antiguo, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-14)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-14">Suelo hidráulico antiguo</h2><p>hace que Amberes entre en la colección</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-13">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">IV · APERTURA / LEVANTE</span>
+<h3>Suelo hidráulico antiguo</h3>
+<p class="v21-info-role">hace que Amberes entre en la colección</p>
+<p class="v21-reading">La obra entra en relación con la superficie construida y con el suelo geométrico del propio espacio.</p>
+<div class="v21-rel-tags"><span>RESONANCIA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>13 · Paseo marítimo</strong><em>vuelve a abrir el aire</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>14 · Suelo hidráulico antiguo</strong><em>hace que Amberes entre en la colección</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>15 · Puerto en la niebla</strong><em>aleja el foco</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-15">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-15" class="v21-slide v21-time movement-4" data-time="15" data-title="Puerto en la niebla" id="tiempo-15">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>15 / 16</span><span>IV · APERTURA / LEVANTE</span></div>
+<a aria-label="Ampliar Puerto en la niebla" class="v21-art-link" href="#zoom-15">
+<span aria-label="Puerto en la niebla, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-15)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-15">Puerto en la niebla</h2><p>aleja el foco</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-14">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">IV · APERTURA / LEVANTE</span>
+<h3>Puerto en la niebla</h3>
+<p class="v21-info-role">aleja el foco</p>
+<p class="v21-reading">Reduce el ruido formal mediante bruma, distancia y economía visual. No repite Amberes: le ofrece una pausa.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>14 · Suelo hidráulico antiguo</strong><em>hace que Amberes entre en la colección</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>15 · Puerto en la niebla</strong><em>aleja el foco</em></div></div><div class="v21-chain-item"><span>CONDUCE A</span><div><strong>16 · Mar de invierno</strong><em>cierra con horizonte físico</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#tiempo-16">→</a>
+</div>
+</div>
+</article><article aria-labelledby="title-16" class="v21-slide v21-time movement-4" data-time="16" data-title="Mar de invierno" id="tiempo-16">
+<div class="v21-time-shell">
+<div class="v21-time-head"><span>16 / 16</span><span>IV · APERTURA / LEVANTE</span></div>
+<a aria-label="Ampliar Mar de invierno" class="v21-art-link" href="#zoom-16">
+<span aria-label="Mar de invierno, obra de Begoña Arlin" class="v21-art" role="img" style="--art:var(--art-16)"></span>
+</a>
+<div class="v21-time-copy"><h2 id="title-16">Mar de invierno</h2><p>cierra con horizonte físico</p></div>
+<div class="v21-time-controls">
+<a aria-label="Anterior" class="v21-arrow" href="#tiempo-15">←</a>
+<details class="v21-info-fallback">
+<summary>INFORMACIÓN</summary>
+<div class="v21-info-body">
+<button aria-label="Cerrar información" class="v21-info-close" hidden="" type="button">×</button>
+<span class="v21-info-movement">IV · APERTURA / LEVANTE</span>
+<h3>Mar de invierno</h3>
+<p class="v21-info-role">cierra con horizonte físico</p>
+<p class="v21-reading">Termina mirando hacia fuera. Recupera agua, horizonte y distancia sin convertir el final en un cierre hermético.</p>
+<div class="v21-rel-tags"><span class="muted-tag">SIN FUNCIÓN PRINCIPAL ASIGNADA</span></div>
+<div class="v21-chain"><div class="v21-chain-item"><span>VIENE DE</span><div><strong>15 · Puerto en la niebla</strong><em>aleja el foco</em></div></div><div class="v21-chain-item current"><span>ESTA OBRA</span><div><strong>16 · Mar de invierno</strong><em>cierra con horizonte físico</em></div></div></div>
+</div>
+</details>
+<a aria-label="Siguiente" class="v21-arrow" href="#cierre">→</a>
+</div>
+</div>
+</article></div></section>
+<section class="section" id="coleccion"><div class="sectionhead"><h2>Colección → exposición</h2><p>VALENCIA ELEMENTAL es una estructura permanente de 32 obras. AMBERES reorganiza 16 de ellas como una secuencia temporal específica.</p></div><div class="v21-collection"><div class="v21-32"><h3>VALENCIA ELEMENTAL</h3><p>32 posiciones · estructura permanente</p><div class="series-groups" aria-label="Cuatro series de Valencia Elemental">
+<div class="series-group" aria-label="Serie I de Valencia Elemental, posiciones 01 a 08">
+<p class="series-caption">SERIE I · POSICIONES 01–08</p>
+<div class="dots">
+<span aria-label="Posición 01 de Valencia Elemental seleccionada para Amberes: La luz de la Albufera, tiempo 01" class="amberes-selected" data-position="01" title="Posición 01 · La luz de la Albufera · AMBERES 01">A</span><span aria-hidden="true" data-position="02"></span><span aria-hidden="true" data-position="03"></span><span aria-label="Posición 04 de Valencia Elemental seleccionada para Amberes: Naranjos de Valencia, tiempo 02" class="amberes-selected" data-position="04" title="Posición 04 · Naranjos de Valencia · AMBERES 02">A</span><span aria-hidden="true" data-position="05"></span><span aria-label="Posición 06 de Valencia Elemental seleccionada para Amberes: Capazo en el Mercado, tiempo 04" class="amberes-selected" data-position="06" title="Posición 06 · Capazo en el Mercado · AMBERES 04">A</span><span aria-hidden="true" data-position="07"></span><span aria-label="Posición 08 de Valencia Elemental seleccionada para Amberes: Azulejos de mi tierra, tiempo 03" class="amberes-selected" data-position="08" title="Posición 08 · Azulejos de mi tierra · AMBERES 03">A</span>
+</div></div>
+<div class="series-group" aria-label="Serie II de Valencia Elemental, posiciones 09 a 16">
+<p class="series-caption">SERIE II · POSICIONES 09–16</p>
+<div class="dots">
+<span aria-label="Posición 09 de Valencia Elemental seleccionada para Amberes: Patio en Penumbra, tiempo 05" class="amberes-selected" data-position="09" title="Posición 09 · Patio en Penumbra · AMBERES 05">A</span><span aria-hidden="true" data-position="10"></span><span aria-label="Posición 11 de Valencia Elemental seleccionada para Amberes: Sombra de Persiana, tiempo 06" class="amberes-selected" data-position="11" title="Posición 11 · Sombra de Persiana · AMBERES 06">A</span><span aria-label="Posición 12 de Valencia Elemental seleccionada para Amberes: Atardecer en el Carmen, tiempo 07" class="amberes-selected" data-position="12" title="Posición 12 · Atardecer en el Carmen · AMBERES 07">A</span><span aria-hidden="true" data-position="13"></span><span aria-hidden="true" data-position="14"></span><span aria-label="Posición 15 de Valencia Elemental seleccionada para Amberes: Calle del Atardecer, tiempo 08" class="amberes-selected" data-position="15" title="Posición 15 · Calle del Atardecer · AMBERES 08">A</span><span aria-hidden="true" data-position="16"></span>
+</div></div>
+<div class="series-group" aria-label="Serie III de Valencia Elemental, posiciones 17 a 24">
+<p class="series-caption">SERIE III · POSICIONES 17–24</p>
+<div class="dots">
+<span aria-label="Posición 17 de Valencia Elemental seleccionada para Amberes: Chispa sobre la ciudad, tiempo 09" class="amberes-selected" data-position="17" title="Posición 17 · Chispa sobre la ciudad · AMBERES 09">A</span><span aria-hidden="true" data-position="18"></span><span aria-label="Posición 19 de Valencia Elemental seleccionada para Amberes: Rostro de ninot, tiempo 10" class="amberes-selected" data-position="19" title="Posición 19 · Rostro de ninot · AMBERES 10">A</span><span aria-label="Posición 20 de Valencia Elemental seleccionada para Amberes: Pólvora, tiempo 11" class="amberes-selected" data-position="20" title="Posición 20 · Pólvora · AMBERES 11">A</span><span aria-hidden="true" data-position="21"></span><span aria-label="Posición 22 de Valencia Elemental seleccionada para Amberes: Después del humo, tiempo 12" class="amberes-selected" data-position="22" title="Posición 22 · Después del humo · AMBERES 12">A</span><span aria-hidden="true" data-position="23"></span><span aria-hidden="true" data-position="24"></span>
+</div></div>
+<div class="series-group" aria-label="Serie IV de Valencia Elemental, posiciones 25 a 32">
+<p class="series-caption">SERIE IV · POSICIONES 25–32</p>
+<div class="dots">
+<span aria-hidden="true" data-position="25"></span><span aria-label="Posición 26 de Valencia Elemental seleccionada para Amberes: Paseo marítimo, tiempo 13" class="amberes-selected" data-position="26" title="Posición 26 · Paseo marítimo · AMBERES 13">A</span><span aria-hidden="true" data-position="27"></span><span aria-label="Posición 28 de Valencia Elemental seleccionada para Amberes: Puerto en la niebla, tiempo 15" class="amberes-selected" data-position="28" title="Posición 28 · Puerto en la niebla · AMBERES 15">A</span><span aria-hidden="true" data-position="29"></span><span aria-label="Posición 30 de Valencia Elemental seleccionada para Amberes: Suelo hidráulico antiguo, tiempo 14" class="amberes-selected" data-position="30" title="Posición 30 · Suelo hidráulico antiguo · AMBERES 14">A</span><span aria-label="Posición 31 de Valencia Elemental seleccionada para Amberes: Mar de invierno, tiempo 16" class="amberes-selected" data-position="31" title="Posición 31 · Mar de invierno · AMBERES 16">A</span><span aria-hidden="true" data-position="32"></span>
+</div></div>
+</div><div aria-label="Leyenda de selección Amberes" class="amberes-dot-legend"><span aria-hidden="true" class="legend-dot">A</span> A = Amberes · 16 obras seleccionadas</div></div><div class="v21-collection-arrow">→</div><div class="v21-16"><h3>AMBERES</h3><p>16 tiempos · composición temporal</p><section><h4>I · ESENCIA / UMBRAL</h4><div class="v21-collection-4"><a class="v21-collection-card" href="#tiempo-01"><span aria-label="La luz de la Albufera, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-01)"></span><b>01</b><strong>La luz de la Albufera</strong></a><a class="v21-collection-card" href="#tiempo-02"><span aria-label="Naranjos de Valencia, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-02)"></span><b>02</b><strong>Naranjos de Valencia</strong></a><a class="v21-collection-card" href="#tiempo-03"><span aria-label="Azulejos de mi tierra, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-03)"></span><b>03</b><strong>Azulejos de mi tierra</strong></a><a class="v21-collection-card" href="#tiempo-04"><span aria-label="Capazo en el Mercado, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-04)"></span><b>04</b><strong>Capazo en el Mercado</strong></a></div></section><section><h4>II · PENUMBRA / RITMO LENTO</h4><div class="v21-collection-4"><a class="v21-collection-card" href="#tiempo-05"><span aria-label="Patio en Penumbra, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-05)"></span><b>05</b><strong>Patio en Penumbra</strong></a><a class="v21-collection-card" href="#tiempo-06"><span aria-label="Sombra de Persiana, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-06)"></span><b>06</b><strong>Sombra de Persiana</strong></a><a class="v21-collection-card" href="#tiempo-07"><span aria-label="Atardecer en el Carmen, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-07)"></span><b>07</b><strong>Atardecer en el Carmen</strong></a><a class="v21-collection-card" href="#tiempo-08"><span aria-label="Calle del Atardecer, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-08)"></span><b>08</b><strong>Calle del Atardecer</strong></a></div></section><section><h4>III · IRRUPCIÓN / FUEGO</h4><div class="v21-collection-4"><a class="v21-collection-card" href="#tiempo-09"><span aria-label="Chispa sobre la ciudad, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-09)"></span><b>09</b><strong>Chispa sobre la ciudad</strong></a><a class="v21-collection-card" href="#tiempo-10"><span aria-label="Rostro de ninot, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-10)"></span><b>10</b><strong>Rostro de ninot</strong></a><a class="v21-collection-card" href="#tiempo-11"><span aria-label="Pólvora, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-11)"></span><b>11</b><strong>Pólvora</strong></a><a class="v21-collection-card" href="#tiempo-12"><span aria-label="Después del humo, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-12)"></span><b>12</b><strong>Después del humo</strong></a></div></section><section><h4>IV · APERTURA / LEVANTE</h4><div class="v21-collection-4"><a class="v21-collection-card" href="#tiempo-13"><span aria-label="Paseo marítimo, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-13)"></span><b>13</b><strong>Paseo marítimo</strong></a><a class="v21-collection-card" href="#tiempo-14"><span aria-label="Suelo hidráulico antiguo, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-14)"></span><b>14</b><strong>Suelo hidráulico antiguo</strong></a><a class="v21-collection-card" href="#tiempo-15"><span aria-label="Puerto en la niebla, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-15)"></span><b>15</b><strong>Puerto en la niebla</strong></a><a class="v21-collection-card" href="#tiempo-16"><span aria-label="Mar de invierno, obra de Begoña Arlin" class="v21-collection-img" role="img" style="--art:var(--art-16)"></span><b>16</b><strong>Mar de invierno</strong></a></div></section></div></div><div class="selection-outside"><strong>FUERA DE ESTA SELECCIÓN</strong><span>16 obras que permanecen en Valencia Elemental.</span></div><div class="ve-outside-gallery" aria-label="16 obras de Valencia Elemental fuera de la selección Amberes"><section class="ve-outside-series" aria-labelledby="ve-outside-i"><h4 id="ve-outside-i">SERIE I · ESENCIA DE VALENCIA</h4><div class="ve-outside-grid"><div class="ve-outside-card"><span aria-label="Sombras del Carmen, obra de Begoña Arlin, posición 02 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-02)"></span><b>02 / 32</b><strong>Sombras del Carmen</strong></div><div class="ve-outside-card"><span aria-label="Luz de mediodía, obra de Begoña Arlin, posición 03 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-03)"></span><b>03 / 32</b><strong>Luz de mediodía</strong></div><div class="ve-outside-card"><span aria-label="Veleros en la Marina, obra de Begoña Arlin, posición 05 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-05)"></span><b>05 / 32</b><strong>Veleros en la Marina</strong></div><div class="ve-outside-card"><span aria-label="Playa de la Malvarrosa, obra de Begoña Arlin, posición 07 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-07)"></span><b>07 / 32</b><strong>Playa de la Malvarrosa</strong></div></div></section><section class="ve-outside-series" aria-labelledby="ve-outside-ii"><h4 id="ve-outside-ii">SERIE II · VALENCIA DESPUÉS DEL SOL</h4><div class="ve-outside-grid"><div class="ve-outside-card"><span aria-label="Agua Profunda, obra de Begoña Arlin, posición 10 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-10)"></span><b>10 / 32</b><strong>Agua Profunda</strong></div><div class="ve-outside-card"><span aria-label="Vegetación del Patio, obra de Begoña Arlin, posición 13 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-13)"></span><b>13 / 32</b><strong>Vegetación del Patio</strong></div><div class="ve-outside-card"><span aria-label="Azulejo Antiguo, obra de Begoña Arlin, posición 14 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-14)"></span><b>14 / 32</b><strong>Azulejo Antiguo</strong></div><div class="ve-outside-card"><span aria-label="Naranjo al Fresco, obra de Begoña Arlin, posición 16 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-16)"></span><b>16 / 32</b><strong>Naranjo al Fresco</strong></div></div></section><section class="ve-outside-series" aria-labelledby="ve-outside-iii"><h4 id="ve-outside-iii">SERIE III · VALENCIA, POLVO Y FUEGO</h4><div class="ve-outside-grid"><div class="ve-outside-card"><span aria-label="Balcón de fiesta, obra de Begoña Arlin, posición 18 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-18)"></span><b>18 / 32</b><strong>Balcón de fiesta</strong></div><div class="ve-outside-card"><span aria-label="Cartón y llama, obra de Begoña Arlin, posición 21 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-21)"></span><b>21 / 32</b><strong>Cartón y llama</strong></div><div class="ve-outside-card"><span aria-label="Fuegos del cielo, obra de Begoña Arlin, posición 23 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-23)"></span><b>23 / 32</b><strong>Fuegos del cielo</strong></div><div class="ve-outside-card"><span aria-label="Ceniza al amanecer, obra de Begoña Arlin, posición 24 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-24)"></span><b>24 / 32</b><strong>Ceniza al amanecer</strong></div></div></section><section class="ve-outside-series" aria-labelledby="ve-outside-iv"><h4 id="ve-outside-iv">SERIE IV · VALENCIA, EL LEVANTE</h4><div class="ve-outside-grid"><div class="ve-outside-card"><span aria-label="Brisa de Levante, obra de Begoña Arlin, posición 25 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-25)"></span><b>25 / 32</b><strong>Brisa de Levante</strong></div><div class="ve-outside-card"><span aria-label="Persiana al viento, obra de Begoña Arlin, posición 27 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-27)"></span><b>27 / 32</b><strong>Persiana al viento</strong></div><div class="ve-outside-card"><span aria-label="Vegetación de sal, obra de Begoña Arlin, posición 29 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-29)"></span><b>29 / 32</b><strong>Vegetación de sal</strong></div><div class="ve-outside-card"><span aria-label="Balaustrada de salitre, obra de Begoña Arlin, posición 32 de Valencia Elemental" class="ve-outside-img" role="img" style="--art:var(--ve-32)"></span><b>32 / 32</b><strong>Balaustrada de salitre</strong></div></div></section></div><div class="ve-collection-complete">VALENCIA ELEMENTAL · 32 / 32</div><div class="integrity"><strong>SELECCIONAR NO ES DESCARTAR. SELECCIONAR ES COMPONER UNA RELACIÓN.</strong><br/><br/>SERIE = posición permanente dentro de VALENCIA ELEMENTAL · MOVIMIENTO = función temporal dentro de AMBERES. Las 16 posiciones señaladas con A identifican las obras seleccionadas para construir la secuencia AMBERES.</div></section>
+<section class="closing" id="cierre"><div class="closing-inner"><div class="n">CIERRE · 16 / 16</div><p>NO HEMOS LLEVADO VALENCIA ELEMENTAL A AMBERES.<br/>HEMOS BUSCADO QUÉ VALENCIA ELEMENTAL PODÍA EXISTIR DENTRO DE AMBERES.</p><div class="closinglinks"><a class="quiet" href="#tiempo-01">VOLVER A RECORRER</a><a class="quiet" href="#ver-las-16">VER LAS 16</a><a class="quiet" href="#coleccion">COLECCIÓN → EXPOSICIÓN</a></div></div></section>
+<footer class="footer"><span>VALENCIA ELEMENTAL · BEGOÑA ARLIN · AMBERES · 2026</span><a class="footer-credit-link" href="https://erikgaren.com" rel="noopener noreferrer" target="_blank">Web Development - Erik GAREN</a></footer>
+<section aria-label="Ampliación de La luz de la Albufera" class="v21-zoom-target" id="zoom-01">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-01">× CERRAR</a>
+<span aria-label="La luz de la Albufera, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-01)"></span>
+</section><section aria-label="Ampliación de Naranjos de Valencia" class="v21-zoom-target" id="zoom-02">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-02">× CERRAR</a>
+<span aria-label="Naranjos de Valencia, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-02)"></span>
+</section><section aria-label="Ampliación de Azulejos de mi tierra" class="v21-zoom-target" id="zoom-03">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-03">× CERRAR</a>
+<span aria-label="Azulejos de mi tierra, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-03)"></span>
+</section><section aria-label="Ampliación de Capazo en el Mercado" class="v21-zoom-target" id="zoom-04">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-04">× CERRAR</a>
+<span aria-label="Capazo en el Mercado, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-04)"></span>
+</section><section aria-label="Ampliación de Patio en Penumbra" class="v21-zoom-target" id="zoom-05">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-05">× CERRAR</a>
+<span aria-label="Patio en Penumbra, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-05)"></span>
+</section><section aria-label="Ampliación de Sombra de Persiana" class="v21-zoom-target" id="zoom-06">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-06">× CERRAR</a>
+<span aria-label="Sombra de Persiana, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-06)"></span>
+</section><section aria-label="Ampliación de Atardecer en el Carmen" class="v21-zoom-target" id="zoom-07">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-07">× CERRAR</a>
+<span aria-label="Atardecer en el Carmen, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-07)"></span>
+</section><section aria-label="Ampliación de Calle del Atardecer" class="v21-zoom-target" id="zoom-08">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-08">× CERRAR</a>
+<span aria-label="Calle del Atardecer, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-08)"></span>
+</section><section aria-label="Ampliación de Chispa sobre la ciudad" class="v21-zoom-target" id="zoom-09">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-09">× CERRAR</a>
+<span aria-label="Chispa sobre la ciudad, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-09)"></span>
+</section><section aria-label="Ampliación de Rostro de ninot" class="v21-zoom-target" id="zoom-10">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-10">× CERRAR</a>
+<span aria-label="Rostro de ninot, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-10)"></span>
+</section><section aria-label="Ampliación de Pólvora" class="v21-zoom-target" id="zoom-11">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-11">× CERRAR</a>
+<span aria-label="Pólvora, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-11)"></span>
+</section><section aria-label="Ampliación de Después del humo" class="v21-zoom-target" id="zoom-12">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-12">× CERRAR</a>
+<span aria-label="Después del humo, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-12)"></span>
+</section><section aria-label="Ampliación de Paseo marítimo" class="v21-zoom-target" id="zoom-13">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-13">× CERRAR</a>
+<span aria-label="Paseo marítimo, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-13)"></span>
+</section><section aria-label="Ampliación de Suelo hidráulico antiguo" class="v21-zoom-target" id="zoom-14">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-14">× CERRAR</a>
+<span aria-label="Suelo hidráulico antiguo, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-14)"></span>
+</section><section aria-label="Ampliación de Puerto en la niebla" class="v21-zoom-target" id="zoom-15">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-15">× CERRAR</a>
+<span aria-label="Puerto en la niebla, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-15)"></span>
+</section><section aria-label="Ampliación de Mar de invierno" class="v21-zoom-target" id="zoom-16">
+<a aria-label="Cerrar ampliación" class="v21-zoom-close" href="#tiempo-16">× CERRAR</a>
+<span aria-label="Mar de invierno, obra de Begoña Arlin" class="v21-zoom-art" role="img" style="--art:var(--art-16)"></span>
+</section>
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  const body=document.body;
+  const track=document.querySelector('.v21-track');
+  const times=[...document.querySelectorAll('.v21-time')];
+  const slides=[...document.querySelectorAll('.v21-slide')];
+  const counter=document.querySelector('.mobile-counter');
+  const navLinks=[...document.querySelectorAll('.navlinks a, .mobile-nav-panel a')];
+  const artSelectors='.v21-thumb,.v21-art,.v21-rel-img,.v21-eco-img,.v21-collection-img,.v21-zoom-art,.ve-outside-img';
+  const mobileTrigger=document.querySelector('.mobile-nav-trigger');
+  const mobileMenu=document.getElementById('mobile-menu');
+  const mobileClose=document.querySelector('.mobile-nav-close');
+  const prefersReduced=()=>matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let activeTime=1;
+
+  const setCounter=(value)=>{if(counter) counter.textContent=value;};
+  const setNavCurrent=(kind)=>{
+    navLinks.forEach(link=>link.removeAttribute('aria-current'));
+    const map={portada:'#portada',overview:'#ver-las-16',collection:'#coleccion',recorrido:'#capitulo-1'};
+    const href=map[kind];
+    if(!href) return;
+    document.querySelectorAll('.navlinks a[href="'+href+'"], .mobile-nav-panel a[href="'+href+'"]').forEach(link=>link.setAttribute('aria-current','true'));
+  };
+  const closeMenu=()=>{
+    if(!mobileMenu) return;
+    mobileMenu.classList.remove('is-open');
+    if(mobileTrigger) mobileTrigger.setAttribute('aria-expanded','false');
+    body.classList.remove('menu-open');
+  };
+  const syncMenuState=()=>{
+    const open=location.hash==='#mobile-menu';
+    if(mobileTrigger) mobileTrigger.setAttribute('aria-expanded',open?'true':'false');
+    body.classList.toggle('menu-open',open);
+  };
+  const refreshContext=()=>{
+    const hash=location.hash||'#portada';
+    if(hash.startsWith('#tiempo-')||hash.startsWith('#capitulo-')||hash.startsWith('#zoom-')){setNavCurrent('recorrido'); setCounter(String(activeTime).padStart(2,'0')+' / 16'); return;}
+    if(hash.startsWith('#ver-las-16')){setNavCurrent('overview'); setCounter('16 OBRAS'); return;}
+    if(hash.startsWith('#coleccion')){setNavCurrent('collection'); setCounter('32 → 16'); return;}
+    setNavCurrent('portada'); setCounter('16 TIEMPOS');
+  };
+  const setActive=(n)=>{
+    activeTime=n;
+    document.querySelectorAll('.v21-overview-card[aria-current="true"]').forEach(x=>x.removeAttribute('aria-current'));
+    const card=document.querySelector('.v21-overview-card[href="#tiempo-'+String(n).padStart(2,'0')+'"]');
+    if(card) card.setAttribute('aria-current','true');
+    refreshContext();
+  };
+  const getSlideByHash=()=>{
+    const hash=location.hash;
+    if(hash.startsWith('#zoom-')) return document.querySelector('#tiempo-'+hash.replace('#zoom-',''));
+    return document.querySelector(hash+'.v21-slide') || document.querySelector('#tiempo-'+String(activeTime).padStart(2,'0'));
+  };
+  const revealHashTarget=(behavior='auto')=>{
+    const hash=location.hash;
+    if(!hash){refreshContext(); return;}
+    if(hash.startsWith('#zoom-')){
+      const timeId='#tiempo-'+hash.replace('#zoom-','');
+      const slide=document.querySelector(timeId);
+      if(slide){slide.scrollIntoView({behavior,inline:'start',block:'nearest'}); if(slide.dataset.time) setActive(Number(slide.dataset.time));}
+      refreshContext();
+      return;
+    }
+    const target=document.querySelector(hash);
+    if(!target){refreshContext(); return;}
+    if(target.classList.contains('v21-slide')){
+      target.scrollIntoView({behavior,inline:'start',block:'nearest'});
+      if(target.dataset.time) setActive(Number(target.dataset.time)); else refreshContext();
+      return;
+    }
+    target.scrollIntoView({behavior,block:'start'});
+    refreshContext();
+  };
+  const navDelta=(d)=>{
+    const current=getSlideByHash();
+    let i=slides.indexOf(current);
+    if(i<0){const t=document.querySelector('#tiempo-'+String(activeTime).padStart(2,'0')); i=slides.indexOf(t);}
+    const target=slides[i+d];
+    if(target){
+      target.scrollIntoView({behavior:prefersReduced()?'auto':'smooth',inline:'start',block:'nearest'});
+      if(target.dataset.time) setActive(Number(target.dataset.time));
+      history.replaceState(null,'','#'+target.id);
+      refreshContext();
+    }
+  };
+
+  if(track && 'IntersectionObserver' in window){
+    const io=new IntersectionObserver(entries=>{
+      entries.forEach(e=>{ if(e.isIntersecting && e.target.dataset.time) setActive(Number(e.target.dataset.time)); });
+    },{root:track,threshold:.62});
+    times.forEach(t=>io.observe(t));
+  }
+
+
+  document.querySelectorAll(artSelectors).forEach(el=>el.setAttribute('draggable','false'));
+  document.addEventListener('dragstart',e=>{if(e.target.closest('.v21-overview-card,.v21-art-link,.v21-collection-card,.v21-zoom-target,.v21-rel-card,.ve-outside-card')) e.preventDefault();});
+  document.addEventListener('contextmenu',e=>{if(e.target.closest(artSelectors)) e.preventDefault();});
+
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape'){
+      const open=document.querySelector('.v21-info-fallback[open]');
+      if(open){open.open=false; return;}
+      if(location.hash==='#mobile-menu'){history.replaceState(null,'','#cerrar-menu'); syncMenuState(); return;}
+      if(location.hash.startsWith('#zoom-')){history.replaceState(null,'','#tiempo-'+String(activeTime).padStart(2,'0')); refreshContext(); return;}
+    }
+    if(e.target.matches('button,summary,a,input,textarea,select')) return;
+    if(e.key==='ArrowRight') navDelta(1);
+    if(e.key==='ArrowLeft') navDelta(-1);
+  });
+
+  let start=null;
+  if(track){
+    track.addEventListener('pointerdown',e=>{start={x:e.clientX,y:e.clientY};});
+    track.addEventListener('pointerup',e=>{
+      if(!start) return;
+      const dx=e.clientX-start.x, dy=e.clientY-start.y;
+      start=null;
+      if(Math.abs(dx)>65 && Math.abs(dx)>Math.abs(dy)*1.25) navDelta(dx<0?1:-1);
+    });
+  }
+
+  document.querySelectorAll('.v21-info-close').forEach(btn=>btn.addEventListener('click',()=>{const d=btn.closest('details'); if(d) d.open=false;}));
+  window.addEventListener('hashchange',()=>{syncMenuState(); if(location.hash!=='#mobile-menu' && location.hash!=='#cerrar-menu') revealHashTarget(prefersReduced()?'auto':'smooth');});
+  window.addEventListener('resize',refreshContext);
+  syncMenuState();
+  revealHashTarget('auto');
+})();
+</script></body></html>
